@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Voice Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="top-header">
+            <h1>My Voice Assistant</h1>
+        </header>
+
+        <div class="chat-container" id="chat-container">
+            <!-- Messages will appear here -->
+            <div class="message assistant-message">
+                Hello! I'm Luffy. Click the microphone to start chatting.
+            </div>
+        </div>
+
+        <div class="controls-area">
+            <div class="mic-wrapper">
+                <button id="mic-btn" class="mic-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="40" viewBox="0 -960 960 960" width="40" fill="currentColor">
+                        <path d="M480-480q33 0 56.5-23.5T560-560v-240q0-33-23.5-56.5T480-880q-33 0-56.5 23.5T400-800v240q0 33 23.5 56.5T480-480Zm0 294q-82 0-155-31.5t-127.5-86Q143-358 111.5-431T80-592h80q0 133 93.5 226.5T480-272q133 0 226.5-93.5T800-592h80q0 83-31.5 156t-86 127.5Q696-254 623-222.5T480-186Zm0 106q-12 0-21-9t-9-21v-88q-14-.6-28.5-4t-27.5-6q-6-1-10-5.5t-4-10.5q0-6 4-10t10-4q5 .5 10.5 1.5t11.5 1.5q13 1 24.5 4t21.5 9q10-6 21.5-9t24.5-4q6-.5 11.5-1.5t10.5-1.5q6 0 10 4t4 10q0 6-4 10.5t-10 5.5q-13 2-27.5 6t-28.5 4v88q0 12-9 21t-21 9Z"/>
+                    </svg>
+                </button>
+                <div class="pulse-ring"></div>
+            </div>
+            <div id="status-text" class="status-text">Ready to listen</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
